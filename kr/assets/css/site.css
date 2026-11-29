@@ -526,3 +526,6 @@ html.fp .grp .card{height:min(640px,70vh)}
   .grp .pinfo p.desc,.grp .pinfo .desc{-webkit-line-clamp:2}
 }
 @media (max-width:420px){#hours{flex-wrap:wrap;row-gap:6px;column-gap:12px;justify-content:flex-start}#hours li{font-size:12px}}
+
+.efoot .chron{margin-left:10px;font-size:11px;color:var(--mute);text-decoration:none;opacity:.45;letter-spacing:.08em}
+.efoot .chron:hover{opacity:1;color:#d6be8c}
