@@ -51,7 +51,7 @@ const NEWS = [
 ];
 const FTABS = [['all', '전체'], ['note', '알림'], ['world', '세계'], ['dev', '개발']];
 const FACTIONS_ALL = [
-  { short: '이방인', en: 'Wanderer', name: '이방인', sub: '이방인과 동행', dot: '#7fb0ff',
+  { short: '이방인', en: 'Stranger', name: '이방인', sub: '이방인과 동행', dot: '#7fb0ff',
     desc: '제 시각의 띠를 벗어나 일곱 땅을 여행하는 이방인과 그 동행. 탈미라의 사람들은 대부분 자기 시각의 띠 안에서 평생을 보내기 때문에, 띠를 넘어 다니는 이는 드물다.',
     cards: [
       { n: '이방인', fig: 'wanderer', t: '일곱 땅을 가로지르며 멈춘 시간을 다시 흐르게 하는 여행자. 여러 시각의 빛을 다룰 수 있는 드문 존재지만, 여행을 시작할 때는 힘을 대부분 잃은 상태다.', w: '무기: 한손검 「자정 속 별」', p: tall(LANDS0[2].p, { seed: 9.1, el: .6 }) },
